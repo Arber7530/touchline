@@ -1,0 +1,12 @@
+{
+  "name":"TOUCHLINE Sports Intelligence",
+  "short_name":"TOUCHLINE",
+  "description":"Personal sports analytics and independent match predictions.",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#090c0b",
+  "theme_color":"#090c0b",
+  "orientation":"portrait-primary",
+  "icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
