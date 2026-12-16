@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#090c0b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="TOUCHLINE" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
   <meta name="description" content="TOUCHLINE — your personal sports intelligence platform." />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" href="./icon.svg" type="image/svg+xml" />
@@ -33,7 +37,7 @@
         <div class="hero-row"><div><div class="eyebrow"><span class="pulse"></span> YOUR SPORTS COMMAND CENTRE</div><h1>Stay ahead<br/><em>of the game.</em></h1><p class="hero-copy">Live intelligence, independent predictions and performance analytics — all in one place.</p></div><div class="hero-date"><span id="todayLabel">TODAY</span><strong id="dateLabel">—</strong><small>EUROPE / ATHENS</small></div></div>
         <div class="stats-strip"><div class="stat"><span>UPCOMING TODAY</span><strong id="statToday">—</strong><small>Across selected competitions</small></div><div class="stat"><span>LIVE NOW</span><strong id="statLive">—</strong><small>Matches in progress</small></div><div class="stat"><span>TRACKED PREDICTIONS</span><strong id="statTracked">0</strong><small>Saved on this device</small></div><div class="stat"><span>MODEL STATUS</span><strong class="stat-green">ACTIVE</strong><small>Poisson · Elo framework</small></div></div>
         <div class="section-heading"><div><div class="eyebrow">MATCHDAY</div><h2>Today on the pitch</h2></div><button class="text-btn" data-goto="fixtures">All fixtures <span>↗</span></button></div>
-        <div class="filter-row" id="dashboardFilters"><button class="chip selected" data-filter="all">All sports</button><button class="chip" data-filter="football">Football</button><button class="chip" data-filter="basketball">Basketball</button><span class="data-stamp" id="lastUpdated">Awaiting data</span></div>
+        <div class="filter-row" id="dashboardFilters"><button class="chip selected" data-filter="all">All sports</button><button class="chip" data-filter="football">Football</button><button class="chip" data-filter="basketball" disabled title="Basketball feed is not connected yet">Basketball · coming soon</button><span class="data-stamp" id="lastUpdated">Awaiting data</span></div>
         <div class="match-grid" id="todayMatches"><div class="empty-state">Connecting to live sports data…</div></div>
         <div class="section-heading secondary-heading"><div><div class="eyebrow">MODEL INSIGHTS</div><h2>Featured analysis</h2></div><span class="subtle-tag">MODEL GENERATED</span></div>
         <div class="insight-grid" id="featuredPredictions"><div class="insight-card muted-card">Predictions appear when reliable team data is available.</div></div>
